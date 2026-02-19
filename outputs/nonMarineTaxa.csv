@@ -1,0 +1,341 @@
+"","wormsTaxa","occurrenceFrequency"
+"121","Ehrenbergia",354
+"78","Chlamydiia",177
+"313","Sulfuricurvum",167
+"231","Pelagibacter",115
+"49","Bradyrhizobium",97
+"76","Chlamydiae",75
+"182","Loefflerella",75
+"58","Callitris",70
+"2","Acholeplasma",64
+"174","Lentomonas",63
+"145","Haptista",61
+"203","Nannochloris",59
+"294","Shinella",52
+"35","Asterococcus",44
+"187","Malonomonas",43
+"326","Treponema",42
+"41","Azospirillum",36
+"109","Desulfonatronum",35
+"70","Cellvibrio",34
+"139","Geobacter",33
+"225","Parvularculales",33
+"1","Acetobacteraceae",30
+"260","Pterocystida",29
+"47","Bos taurus",28
+"10","Alistipes",27
+"51","Brassica",27
+"61","Canis familiaris",26
+"284","Saccharospirillaceae",26
+"11","Amaricoccus",25
+"124","Elusimicrobiaceae",25
+"274","Rikenellaceae",25
+"206","Neisseriaceae",24
+"66","Casuarina",23
+"16","Anaerobacter",22
+"156","Hymenobacter",22
+"283","Ruminococcaceae",22
+"92","Cucurbitaceae",21
+"57","Burkholderiaceae",19
+"110","Desulfonema",19
+"125","Elusimicrobium",19
+"133","Fagales",19
+"148","Heribaudiella",19
+"304","Sphingobacteriaceae",19
+"17","Anaerolineaceae",18
+"131","Eucalyptus",18
+"279","Roseomonas",16
+"327","Triticum",16
+"108","Desulfococcus",15
+"306","Sphingobium",15
+"83","Citrus",14
+"257","Psathyrella",14
+"276","Rosales",14
+"193","Mesorhizobium",13
+"251","Prevotella",13
+"52","Brassica oleracea",12
+"224","Parvodinium",12
+"305","Sphingobacterium",12
+"12","Amblyseius",11
+"43","Bdellovibrio",11
+"106","Deinococcus",11
+"186","Magnetospirillum",11
+"198","Moraxella",11
+"275","Rosaceae",11
+"79","Chlamydophila",10
+"195","Methylophilaceae",10
+"202","Myroides",10
+"217","Ovis aries",10
+"297","Sinobacteraceae",10
+"339","Xanthobacteraceae",10
+"3","Acidobacteriaceae",9
+"38","Aureimonas",9
+"197","Moraceae",9
+"200","Musaceae",9
+"209","Nevskia",9
+"222","Parachlamydia",9
+"286","Salicola",9
+"24","Aquicella",8
+"75","Chamaecyparis",8
+"84","Citrus sinensis",8
+"152","Hydrogenophaga",8
+"170","Lactococcus",8
+"171","Legionella",8
+"271","Rickettsia",8
+"335","Vitaceae",8
+"27","Araucariales",7
+"103","Daucus carota",7
+"218","Oxalis",7
+"246","Porphyromonas",7
+"72","Cenchrus",6
+"90","Craurococcus",6
+"128","Eragrostis",6
+"135","Festuca",6
+"172","Legionellaceae",6
+"214","Oenothera",6
+"229","Pedobacter",6
+"307","Sphingosinicella",6
+"340","Zingiberales",6
+"6","Afipia",5
+"9","Alicyclobacillus",5
+"39","Avena",5
+"46","Bifidobacterium",5
+"81","Cicadellidae",5
+"96","Cymbella",5
+"136","Formicidae",5
+"137","Fusobacterium",5
+"157","Hymenoptera",5
+"158","Hyphomicrobium",5
+"166","Jasminum",5
+"169","Lachnospiraceae",5
+"173","Legionellales",5
+"194","Methylomonas",5
+"208","Neorickettsia",5
+"212","Noctuidae",5
+"230","Pedomicrobium",5
+"252","Prevotellaceae",5
+"328","Truepera",5
+"330","Turicibacter",5
+"5","Aerococcus",4
+"71","Celtis",4
+"113","Dixoniella",4
+"114","Dodonaea",4
+"143","Haemophilus",4
+"144","Haliscomenobacter",4
+"161","Indigofera",4
+"177","Leucaena",4
+"183","Lolium",4
+"207","Neisseriales",4
+"239","Plantago",4
+"240","Plantago lanceolata",4
+"242","Poa",4
+"272","Rickettsiaceae",4
+"273","Rickettsiales",4
+"287","Salinibacter",4
+"308","Sporobolus",4
+"322","Thermodesulfovibrio",4
+"332","Tyrophagus putrescentiae",4
+"8","Agrostis",3
+"26","Araucariaceae",3
+"31","Artiodactyla",3
+"33","Asparagus",3
+"34","Asparagus officinalis",3
+"36","Asteroideae",3
+"44","Beijerinckiaceae",3
+"77","Chlamydiales",3
+"86","Cloacibacterium",3
+"94","Cupressaceae",3
+"97","Cyperus",3
+"104","Dehalococcoides",3
+"122","Eleusine",3
+"127","Entomophthoraceae",3
+"150","Hydrocarboniphaga",3
+"153","Hydrogenophilaceae",3
+"155","Hydromys chrysogaster",3
+"162","Insolitispirillum",3
+"178","Leuconostoc",3
+"204","Negativicutes",3
+"205","Neisseria",3
+"211","Nitrosospira",3
+"221","Papilionoideae",3
+"235","Phasianidae",3
+"237","Pinaceae",3
+"245","Pontibacter",3
+"253","Procryptobia",3
+"264","Rhizidiomyces",3
+"270","Richardia",3
+"296","Simkaniaceae",3
+"299","Solirubrobacter",3
+"312","Stylonychia lemnae",3
+"336","Vitales",3
+"338","Wallemia sebi",3
+"13","Ambrosia",2
+"14","Ambrosia paniculata",2
+"22","Aphis craccivora",2
+"32","Asparagales",2
+"54","Bromus",2
+"55","Brucellaceae",2
+"60","Canis",2
+"62","Capnocytophaga",2
+"67","Catharanthus roseus",2
+"68","Cecidomyiidae",2
+"93","Cucurbitales",2
+"99","Cyperus brevifolioides",2
+"100","Cyperus brevifolius",2
+"112","Dialister",2
+"115","Dodonaea viscosa",2
+"119","Dyadobacter",2
+"126","Emilia",2
+"129","Erysipelotrichaceae",2
+"138","Gemmata",2
+"142","Gonostomum",2
+"147","Hemiophrys",2
+"163","Ipomoea",2
+"167","Kaistia",2
+"175","Lepidoptera",2
+"180","Limnobacter",2
+"189","Martelella",2
+"192","Melia azedarach",2
+"196","Microvirga",2
+"201","Myrmecia",2
+"220","Pannonibacter",2
+"233","Peptostreptococcus",2
+"236","Pholcus",2
+"254","Proteaceae",2
+"259","Psychodidae",2
+"263","Ramlibacter",2
+"268","Rhodocyclales",2
+"278","Roseivivax",2
+"288","Salinivibrio",2
+"291","Schizoporaceae",2
+"298","Skermanella",2
+"311","Stenotrophomonas",2
+"318","Terrimonas",2
+"321","Theleodinium",2
+"324","Thermus",2
+"329","Tubeufia",2
+"331","Tyrophagus",2
+"337","Wallemia",2
+"4","Acrodontium",1
+"7","Aggregatibacter",1
+"15","Anacardiaceae",1
+"18","Anaeromyxobacter",1
+"19","Anaplasmataceae",1
+"20","Anoxybacillus",1
+"21","Anthemideae",1
+"23","Apusomonas",1
+"25","Araliaceae",1
+"28","Artemia franciscana",1
+"29","Artemia sinica",1
+"30","Artemisia",1
+"37","Asticcacaulis",1
+"40","Azospira",1
+"42","Bauhinia",1
+"45","Bidens",1
+"48","Bovidae",1
+"50","Bradysia",1
+"53","Brevibacillus",1
+"56","Bryaceae",1
+"59","Callitris rhomboidea",1
+"63","Capra hircus",1
+"64","Cardiobacterium",1
+"65","Castellaniella",1
+"69","Cedrus",1
+"73","Centella asiatica",1
+"74","Cephalipterum",1
+"80","Chrysowaernella",1
+"82","Cissus",1
+"85","Clenchiellidae",1
+"87","Commelina",1
+"88","Convolvulaceae",1
+"89","Coprobacillus",1
+"91","Ctenolepisma",1
+"95","Cupriavidus",1
+"98","Cyperus aggregatus",1
+"101","Cytophaga",1
+"102","Dactylis",1
+"105","Deinococcaceae",1
+"107","Delonix",1
+"111","Desulfosporosinus",1
+"116","Dolosigranulum",1
+"117","Dorea",1
+"118","Duranta",1
+"120","Dysgonomonas",1
+"123","Eleusine indica",1
+"130","Erysipelotrichales",1
+"132","Eupatorieae",1
+"134","Ferribacterium",1
+"140","Gluconacetobacter",1
+"141","Gnaphalium luteoalbum subsp. affine",1
+"146","Heliantheae",1
+"149","Hordeum",1
+"151","Hydrocotyle",1
+"154","Hydrogenophilus",1
+"159","Hypochaeris radicata",1
+"160","Incisitermes",1
+"164","Isosphaera",1
+"165","Jaagichlorella",1
+"168","Koelreuteria",1
+"176","Leptotrichia",1
+"179","Ligustrum",1
+"181","Lobosphaera",1
+"184","Lucilia cuprina",1
+"185","Macfadyena unguis-cati",1
+"188","Marinospirillum",1
+"190","Medicago polymorpha",1
+"191","Megamonas",1
+"199","Mrakiaceae",1
+"210","Niabella",1
+"213","Nyctaginaceae",1
+"215","Oribacterium",1
+"216","Ovis",1
+"219","Paludibacter",1
+"223","Parachlamydiaceae",1
+"226","Passer domesticus",1
+"227","Passiflora suberosa",1
+"228","Pedaliaceae",1
+"232","Peniophora",1
+"234","Phallaceae",1
+"238","Planktothricoides",1
+"241","Plasmopara",1
+"243","Polydesmida",1
+"244","Polypodiaceae",1
+"247","Portulaca oleracea",1
+"248","Poteriospumella lacustris",1
+"249","Pottiaceae",1
+"250","Prestauroneis",1
+"255","Protosteliida",1
+"256","Protostelium",1
+"258","Psocoptera",1
+"261","Puccinia",1
+"262","Pucciniales",1
+"265","Rhizidiomycetaceae",1
+"266","Rhodoblastus",1
+"267","Rhodocyclaceae",1
+"269","Rhynchodemus sylvaticus",1
+"277","Roseicyclus",1
+"280","Rubritepida",1
+"281","Rubus",1
+"282","Rumex",1
+"285","Saccharospirillum",1
+"289","Salvia",1
+"290","Sandaracinobacter",1
+"292","Sciaridae",1
+"293","Selenicereus",1
+"295","Silene",1
+"300","Soliva",1
+"301","Sonchus",1
+"302","Spathodea campanulata",1
+"303","Sphagneticola trilobata",1
+"309","Spumochlamys",1
+"310","Steatoda triangulosa",1
+"314","Symphypleona",1
+"315","Taphrinales",1
+"316","Telmatoblechnum",1
+"317","Terasakiella",1
+"319","Tetrahymena",1
+"320","Thauera",1
+"323","Thermomonas",1
+"325","Trebouxia",1
+"333","Ulva meridionalis",1
+"334","Vermamoeba",1
