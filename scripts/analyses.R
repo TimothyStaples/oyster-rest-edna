@@ -159,7 +159,7 @@ plot(NULL, xlim=c(-1.75,4), ylim=c(-0.08,0.05), xaxt="n", xlab="", ylab = "")
 abline(h=0, lty="31")
 axis(side=1, at=log(c(0.5,1,5,10, 20, 30)), labels=c(0.5,1,5,10, 20, 30))
 axis(side=1, at=log(c(seq(0.1,1,0.1), seq(1,30,1))), labels=NA, tcl=-0.125)
-mtext(side=1, line=1.5, text="Genus diversity at six months (group intercept)")
+mtext(side=1, line=1.5, text="Genus diversity at nine months (group intercept)")
 mtext(side=2, line=2.25, text="Slope of genus diversity change over time", las=0)
 
 hypText = c("ageT = 0",
@@ -204,7 +204,7 @@ plot(NULL, xlim=c(-4,4), ylim=c(-0.08,0.05), xaxt="n", xlab="", ylab = "")
 abline(h=0, lty="31")
 axis(side=1, at=log(c(0.5,1,5,10, 20, 30)), labels=c(0.5,1,5,10, 20, 30))
 axis(side=1, at=log(c(seq(0.1,1,0.1), seq(1,30,1))), labels=NA, tcl=-0.125)
-mtext(side=1, line=1.5, text="Family richness at six months (group intercept)")
+mtext(side=1, line=1.5, text="Family richness at nine months (group intercept)")
 mtext(side=2, line=2.25, text="Slope of family richness change over time", las=0)
 
 plotCols = taxCols[match(unique(divDF$group), names(taxCols))]
@@ -306,7 +306,7 @@ plot(NULL, xlim=c(5,60), ylim=c(0,20), xaxt="n", xlab="", ylab="")
 points(y=jitter(mollDiv$S, amount=0.2), x=mollDiv$age + c(-1,1)[as.factor(mollDiv$class)], 
        pch=c(16,1)[as.factor(mollDiv$class)],
        col=mollCol[as.factor(mollDiv$class)])
-axis(side=1, at=c(6,18,48), labels=NA)
+axis(side=1, at=c(9,21,42), labels=NA)
 mtext(side=2, line=1.5, text="Genus richness", las=0)
 
 legend(x=relative.axis.point(0.35,"x"), y=relative.axis.point(0.15,"y"), y.intersp=0.75,
