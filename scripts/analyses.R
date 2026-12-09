@@ -8,7 +8,7 @@ library(lme4)
 library(performance)
 library(DHARMa)
 
-setwd("/Users/uqtstapl/Dropbox/Tim/DECRA/researchProjects/oysterReefs/oyster-rest-edna")
+setwd("/Users/uqtstapl/Dropbox/Tim/DECRA/researchProjects/completedProjects/oysterReefs/oyster-rest-edna")
 source("./tools/Relative Axis Point.R")
 
 bayesSimulate = function(model){ createDHARMa(
@@ -25,9 +25,13 @@ dfRob <- read.csv("./datasets/filteredData.csv")
 # taxon names & colours ####
 
 taxaGroups = c("Cnidarians", "Crustaceans",
-               "Fish", "Flatworms", "Macroalgae",
-               "Molluscs", "Roundworms", 
-               "Sponges", "Worms")
+               "Fish", "Platyhelminthes", "Macroalgae",
+               "Molluscs", "Nematodes", 
+               "Sponges", "Annelids")
+
+dfRob$Group[dfRob$Group == "Flatworms"] = "Platyhelminthes"
+dfRob$Group[dfRob$Group == "Roundworms"] = "Nematodes"
+dfRob$Group[dfRob$Group == "Worms"] = "Annelids"
 
 taxCols =  c(
   "Bryozoans"     = "#1B9E77",  # Teal green
@@ -35,19 +39,19 @@ taxCols =  c(
   "Crustaceans"   = "#7570B3",  # Purple
   "Echinoderms"   = "#E7298A",  # Magenta pink
   "Fish"          = "#A6CEE3",  # Olive green
-  "Flatworms"     = "#E6AB02",  # Mustard yellow
+  "Platyhelminthes"     = "#E6AB02",  # Mustard yellow
   "Macroalgae"   = "#66A61E",  # Light blue
   "Molluscs"      = "#FC8D62",  # Salmon orange
   "Plants"        = "#B2DF8A",  # Light green
   "Red algae"     = "#D95F02",  # Vivid red
   "Ribbon worms"  = "#A6761D",  # Earthy brown
-  "Roundworms"    = "#666666",  # Dark grey
+  "Nematodes"    = "#666666",  # Dark grey
   "Sponges"       = "#1F78B4",  # Rich blue
   "Tunicates"     = "#CAB2D6",  # Soft lavender
-  "Worms"         = "#FFD92F"   # Bright yellow
+  "Annelids"         = "#FFD92F"   # Bright yellow
 )
 
-# taxon trait data ###
+# taxon trait data ####
 
 load("./datasets/marineSpeciesTraits.RData")
 speciesList$feedingType = as.factor(speciesList$feedingType)
@@ -101,7 +105,7 @@ divDF$collectionDate = dfRobGenus$CollectionDate[match(divDF$sampleID, dfRobGenu
 robAge <- read.csv("./outputs/robListAge.csv")
 divDF$age = robAge$age[match(divDF$robN, robAge$ClientSampleID)]
 
-# convert 6 month age to 0
+# convert 9 month age to 0
 divDF$ageT = divDF$age - 6
 
 #                 family ####
@@ -167,7 +171,7 @@ hypText = c("ageT = 0",
 brmSlope = hypothesis(genusM3, hypText)$hypothesis
 brmInt = summary(genusM3)$fixed[!grepl("\\:|ageT", rownames(summary(genusM3)$fixed)),]
 
-plotCols = taxCols[match(unique(divDF$group), names(taxCols))]
+plotCols = taxCols[match(sort(unique(divDF$group)), names(taxCols))]
 
 points(y=brmSlope$Estimate,
        x= brmInt$Estimate,
@@ -324,7 +328,7 @@ text(x=relative.axis.point(0.02, "x"), y=relative.axis.point(0.95, "y"),
 plot(NULL, xlim=c(5,60), ylim=c(0,15), xaxt="n", xlab="", ylab="")
 points(y=jitter(mollDiv$Sfam, amount=0.2), x=mollDiv$age + c(-1,1)[as.factor(mollDiv$class)], pch=c(16,1)[as.factor(mollDiv$class)],
        col=mollCol[as.factor(mollDiv$class)])
-axis(side=1, at=c(6,18,48), mgp=c(3,0.2,0))
+axis(side=1, at=c(9,21,42), mgp=c(3,0.2,0))
 mtext(side=1, line=1, text="Age of restored oyster reef (months)")
 mtext(side=2, line=1.5, text="Family richness", las=0)
 
@@ -855,10 +859,12 @@ oysterFamCat = oysterFamCat[order(oysterFamCat$genus),]
 pdf("./Figures/OysterRDAbyOccurrence.pdf", height=5, width=8, useDingbats = FALSE, bg="white")
 par(mar=c(3,3,0.5,0.5), ps=10, tcl=-0.25, mgp=c(3,0.5,0), las=1)
 
-plot(oysterAbund ~ oysters, cex=1.5, pch=(21:25)[oysterFamCat$cat], bg=as.numeric(oysterFamCat$cat),
+oysterCols <- c("#ef4444","#2563eb", "#10b981", "#f59e0b", "#8b5cf6")
+
+plot(oysterAbund ~ oysters, cex=1.5, pch=(21:25)[oysterFamCat$cat], bg=oysterCols[oysterFamCat$cat],
      xlim=c(0.6,-0.9), ylim=c(-0.05, 1), xlab="", ylab="")
 axis(side=2, at=1:9, tcl=-0.125, labels=NA)
-text(oysterAbund ~ oysters, col=as.numeric(as.factor(oysterFamCat$cat)),
+text(oysterAbund ~ oysters, col=oysterCols[oysterFamCat$cat],
      labels=names(oysters), pos=c(2,4), font=3)
 mtext(side=2, line=2, las=0, text="eDNA sample occurrence proportion (n = 54)", las=0)
 mtext(side=1, line=1.5, las=0, text="RDA1")

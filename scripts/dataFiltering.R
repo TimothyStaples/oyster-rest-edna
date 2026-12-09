@@ -5,7 +5,7 @@
 rm(list=ls())
 library(tidyverse)
 
-setwd("/Users/uqtstapl/Dropbox/Tim/DECRA/researchProjects/oysterReefs/oyster-rest-edna")
+setwd("/Users/uqtstapl/Dropbox/Tim/DECRA/researchProjects/completedProjects/oysterReefs/oyster-rest-edna")
 source("./tools/Relative Axis Point.R")
 
 # load in species trait data from
@@ -156,9 +156,32 @@ dfMarine = droplevels(dfWorms[dfWorms$wormsName %in% taxRefDF$scientificname[mar
 
 # pick multi-cellular, likely ROB-resident groups
 taxaGroups = c("Cnidarians", "Crustaceans",
-               "Fish", "Flatworms", "Macroalgae",
-               "Molluscs", "Roundworms", 
-               "Sponges", "Worms")
+               "Fish", "Platyhelminthes", "Macroalgae",
+               "Molluscs", "Nematodes", 
+               "Sponges", "Annelids")
+
+dfMarine$Group[dfMarine$Group == "Flatworms"] = "Platyhelminthes"
+dfMarine$Group[dfMarine$Group == "Roundworms"] = "Nematodes"
+dfMarine$Group[dfMarine$Group == "Worms"] = "Annelids"
+
+taxCols =  c(
+  "Bryozoans"     = "#1B9E77",  # Teal green
+  "Cnidarians"    = "#E31A1C",  # Orange
+  "Crustaceans"   = "#7570B3",  # Purple
+  "Echinoderms"   = "#E7298A",  # Magenta pink
+  "Fish"          = "#A6CEE3",  # Olive green
+  "Platyhelminthes"     = "#E6AB02",  # Mustard yellow
+  "Macroalgae"   = "#66A61E",  # Light blue
+  "Molluscs"      = "#FC8D62",  # Salmon orange
+  "Plants"        = "#B2DF8A",  # Light green
+  "Red algae"     = "#D95F02",  # Vivid red
+  "Ribbon worms"  = "#A6761D",  # Earthy brown
+  "Nematodes"    = "#666666",  # Dark grey
+  "Sponges"       = "#1F78B4",  # Rich blue
+  "Tunicates"     = "#CAB2D6",  # Soft lavender
+  "Annelids"         = "#FFD92F"   # Bright yellow
+)
+
 
 # separate macroalgae from microalgae
 algae = sort(unique(dfMarine$genus[grepl("algae", dfMarine$Group)]))
@@ -183,24 +206,6 @@ sort(table(dfMulti$wormsRank[dfMulti$Group == "Other"]), decreasing=TRUE)
 
 # there's some ray-finned fish that aren't added to the Fish Group
 dfMulti$Group[dfMulti$class == "Teleostei"] = "Fish"
-
-taxCols =  c(
-  "Bryozoans"     = "#1B9E77",  # Teal green
-  "Cnidarians"    = "#E31A1C",  # Orange
-  "Crustaceans"   = "#7570B3",  # Purple
-  "Echinoderms"   = "#E7298A",  # Magenta pink
-  "Fish"          = "#A6CEE3",  # Olive green
-  "Flatworms"     = "#E6AB02",  # Mustard yellow
-  "Macroalgae"   = "#66A61E",  # Light blue
-  "Molluscs"      = "#FC8D62",  # Salmon orange
-  "Plants"        = "#B2DF8A",  # Light green
-  "Red algae"     = "#D95F02",  # Vivid red
-  "Ribbon worms"  = "#A6761D",  # Earthy brown
-  "Roundworms"    = "#666666",  # Dark grey
-  "Sponges"       = "#1F78B4",  # Rich blue
-  "Tunicates"     = "#CAB2D6",  # Soft lavender
-  "Worms"         = "#FFD92F"   # Bright yellow
-)
 
 taxCols = taxCols[taxaGroups]
 
